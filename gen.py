@@ -372,7 +372,7 @@ def main():
                             outline=(176, 164, 138))
         d.text((x0 + 10, 136), value, font=bold(18), fill=RED if i % 2 else TEAL)
         block(d, x0 + 10, 157, label, sans(8), MUTED, 122, 9, 1)
-    for i, hero in enumerate(HEROES):
+    for i, hero in enumerate([HEROES[2], HEROES[0], HEROES[1]]):
         x0 = 8 + i * 336
         card(d, [x0, 176, x0 + 328, 400], hero, 92, 20, 12, why=hero[6],
              body_lines=3)
